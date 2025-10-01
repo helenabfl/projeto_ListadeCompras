@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="https://cdn.tailwindcss.com"></script>
+        <title>✧ Lista de Compras ✧</title>
+    </head>
+    <body class="bg-green-100 font-mono">
+        <header>
+        <h1 class="text-4xl font-semibold uppercase text-gray-600 text-center tracking-wide drop-shadow-md hover:text-lime-200 py-7 bg-green-300">Lista de Compras</h1>
+         </header>
+        <main>
+            <form id="lista">
+            <h2 class="font-semibold text-2xl text-center bg-blue-200 py-5">Adicione os produtos:</h2>
+            <input type="text" id="novoItem" placeholder="Nome do produto" class="m-2 p-2 border rounded" required>
+            <input type="number" id="preco" placeholder="Preço" class="p-2 border rounded" required>
+            <input type="text" id="categoria" placeholder="Categoria" class="p-2 border rounded" required>
+            <input type="text" id="origem" placeholder="Origem" class="p-2 border rounded" required>
+            <input type="number" id="lote" placeholder="Lote" class="p-2 border rounded" required>
+            <input type="date" id="validade" class="p-2 border rounded" required>
+            <button id = "add" type="submit" class="bg-blue-500 text-white px-3 py-1 rounded hover:bg-green-600">Adicionar</button>
+        </form>
+        <a href="lista.html" target="_blank"class="block underline text-lime-600 m-8 hover:text-lime-700">-> Ir para lista de itens</a>
+        
+        <a href="index.html" target="_blank"class="underline text-slate-400 m-8 hover:text-slate-700">-> Voltar para página inicial</a>
+        </main>
+        <script src="../js/cadastro.js"> </script>
+            
+        </body>
+    </html>

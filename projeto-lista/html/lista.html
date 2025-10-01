@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>✦ Lista de Produtos ✦</title>
+</head>
+<body class="bg-green-100 font-mono">
+    <div class="overflow-x-auto">
+    <h1 class="text-4xl font-semibold uppercase text-gray-700 text-center tracking-wide drop-shadow-md hover:text-lime-200 py-7 bg-blue-200">Lista de produtos</h1>
+     <table class="min-w-full border">
+        <thead class="text-1xl font-semibold text-center bg-blue-200">
+            <tr class="bg-green-200">
+                <th class="py-4 px-2 border-r border-green-500 w-40 min-w-[100px]" >Nome</th>
+                <th class="py-4 px-2 border-r border-green-500 w-40 min-w-[100px]">Preço</th>
+                <th class="py-4 px-2 border-r border-green-500 w-40 min-w-[100px]">Categoria</th>
+                <th class="py-4 px-2 border-r border-green-500 w-40 min-w-[100px]">Origem</th>
+                <th class="py-4 px-2 border-r border-green-500 w-40 min-w-[100px]">Lote</th>
+                <th class="py-4 px-2 border-r border-green-500 w-40 min-w-[100px]">Validade</th>
+                <th class="py-4 px-2 border-r border-green-500 w-40 min-w-[100px]">Ações</th>                   
+            </tr>
+    </thead>
+    <tbody id="tabela">
+    </tbody>
+  </table>
+  </div>
+    
+<footer class="py-2 px-9 sm:px-6 md:px-9 border border-blue-500 bg-teal-100 flex flex-wrap gap-2">
+    <button class="bg-blue-500 text-white px-3 py-1 rounded hover:bg-blue-600" type="button" id="ordenar">Ordernar</button>
+    <button class="bg-red-500 text-white px-3 py-1 rounded hover:bg-red-600"type="button" id="limpar">Limpar lista</button>
+</footer>
+
+<script src="../js/lista.js"></script>
+</body>
+</html>
